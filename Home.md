@@ -1,0 +1,8 @@
+* [leaguewizard](leaguewizard/index.md)
+    * [callback_handler](leaguewizard/callback_handler.md)
+    * [config](leaguewizard/config/index.md)
+    * [constants](leaguewizard/constants.md)
+    * [core](leaguewizard/core.md)
+    * [exceptions](leaguewizard/exceptions.md)
+    * [mobalytics](leaguewizard/mobalytics.md)
+    * [models](leaguewizard/models.md)
