@@ -1,5 +1,6 @@
 - [Home](https://github.com/amburgao/leaguewizard/wiki)
   - [Purpose](https://github.com/amburgao/leaguewizard/wiki/Purpose)
   - [Getting Started](https://github.com/amburgao/leaguewizard/wiki/GettingStarted)
+  - [Configuration](https://github.com/amburgao/leaguewizard/wiki/Configuration)
   - [Development](https://github.com/amburgao/leaguewizard/wiki/Development)
   - [API Reference](https://github.com/amburgao/leaguewizard/wiki/ApiReference)
