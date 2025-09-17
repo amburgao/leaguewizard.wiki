@@ -1,11 +1,26 @@
-## Motivation
+### **Why I Built This**
 
-As a casual player, I always found convenient apps made for automating the setup of builds, runes and spells, but I always face the same problem.
+As a casual League player, I've always appreciated tools that automate setting up
+builds, runes, and spells. However, I kept running into the same frustrating issue.
 
-## The problem
+### **The Problem With Existing Tools**
 
-Most of apps with this purpose has either a heavy launcher or use Overwolf, that for my setup, make League unplayable while they run on background.
+Most apps for this either come with a resource-heavy launcher or require Overwolf.
+On my system, having these running in the background makes League practically
+unplayable.
 
-## The solution
+### **My Solution**
 
-Well, as the only feature I needed was import automation, why not build my own? And there is it, not perfect, but supply my needs and I hope it can supply your's too.
+Since all I really needed was automated import functionality, I decided to build
+my own lightweight tool. It's not perfect, but it meets my needs—and I hope it'll
+meet yours too!
+
+##
+
+**Navigation**
+
+- [Home](https://github.com/amburgao/leaguewizard/wiki)
+- [Getting Started](<https://github.com/amburgao/leaguewizard/wiki/Getting Started>)
+- [Configuration](https://github.com/amburgao/leaguewizard/wiki/Configuration)
+- [Development](https://github.com/amburgao/leaguewizard/wiki/Development)
+- [API Reference](<https://github.com/amburgao/leaguewizard/wiki/API Reference>)
